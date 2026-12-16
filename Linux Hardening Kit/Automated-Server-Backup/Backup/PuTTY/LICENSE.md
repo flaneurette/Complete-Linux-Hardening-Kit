@@ -20,7 +20,7 @@ In particular, note that the MIT licence is compatible with the GNU GPL. So if y
 
 MIT License
 
-Copyright (c) 2025 Activelore
+Copyright (c) 2025 Flaneurette
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

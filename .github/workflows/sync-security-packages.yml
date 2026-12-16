@@ -16,14 +16,14 @@ jobs:
       - name: Checkout Complete-Linux-Hardening-Kit
         uses: actions/checkout@v4
         with:
-          repository: activelore/Complete-Linux-Hardening-Kit
+          repository: flaneurette/Complete-Linux-Hardening-Kit
           token: ${{ secrets.SSP }}
           path: Complete-Linux-Hardening-Kit
           
       - name: Checkout Server-Scripts
         uses: actions/checkout@v4
         with:
-          repository: activelore/Server-Scripts
+          repository: flaneurette/Server-Scripts
           token: ${{ secrets.SSP }}
           path: Server-Scripts
       
@@ -36,7 +36,7 @@ jobs:
       - name: Checkout Apache-Honeypot
         uses: actions/checkout@v4
         with:
-          repository: activelore/Apache-Honeypot
+          repository: flaneurette/Apache-Honeypot
           token: ${{ secrets.SSP }}
           path: Apache-Honeypot
       
@@ -49,7 +49,7 @@ jobs:
       - name: Checkout Auto-enable-UFW
         uses: actions/checkout@v4
         with:
-          repository: activelore/Auto-enable-UFW
+          repository: flaneurette/Auto-enable-UFW
           token: ${{ secrets.SSP }}
           path: Auto-enable-UFW
       
@@ -62,7 +62,7 @@ jobs:
       - name: Checkout Automated-Server-Backup
         uses: actions/checkout@v4
         with:
-          repository: activelore/Automated-Server-Backup
+          repository: flaneurette/Automated-Server-Backup
           token: ${{ secrets.SSP }}
           path: Automated-Server-Backup
       
@@ -75,7 +75,7 @@ jobs:
       - name: Checkout Comprehensive-Fail2ban-Configuration
         uses: actions/checkout@v4
         with:
-          repository: activelore/Comprehensive-Fail2ban-Configuration
+          repository: flaneurette/Comprehensive-Fail2ban-Configuration
           token: ${{ secrets.SSP }}
           path: Comprehensive-Fail2ban-Configuration
       
@@ -88,7 +88,7 @@ jobs:
       - name: Checkout Comprehensive-Linux-Server-Hardening-Guide
         uses: actions/checkout@v4
         with:
-          repository: activelore/Comprehensive-Linux-Server-Hardening-Guide
+          repository: flaneurette/Comprehensive-Linux-Server-Hardening-Guide
           token: ${{ secrets.SSP }}
           path: Comprehensive-Linux-Server-Hardening-Guide
       
@@ -101,7 +101,7 @@ jobs:
       - name: Checkout IP-Block
         uses: actions/checkout@v4
         with:
-          repository: activelore/IP-Block
+          repository: flaneurette/IP-Block
           token: ${{ secrets.SSP }}
           path: IP-Block
       
@@ -114,7 +114,7 @@ jobs:
       - name: Checkout Linux-Rat-Scan
         uses: actions/checkout@v4
         with:
-          repository: activelore/Linux-Rat-Scan
+          repository: flaneurette/Linux-Rat-Scan
           token: ${{ secrets.SSP }}
           path: Linux-Rat-Scan
       
@@ -127,7 +127,7 @@ jobs:
       - name: Checkout Tailscale-Monitor
         uses: actions/checkout@v4
         with:
-          repository: activelore/Tailscale-Monitor
+          repository: flaneurette/Tailscale-Monitor
           token: ${{ secrets.SSP }}
           path: Tailscale-Monitor
       
@@ -140,7 +140,7 @@ jobs:
       - name: Checkout Verify-USB-Stick
         uses: actions/checkout@v4
         with:
-          repository: activelore/Verify-USB-Stick
+          repository: flaneurette/Verify-USB-Stick
           token: ${{ secrets.SSP }}
           path: Verify-USB-Stick
       
@@ -153,7 +153,7 @@ jobs:
       - name: Checkout PHP-Traffic-Volumizer
         uses: actions/checkout@v4
         with:
-          repository: activelore/PHP-Traffic-Volumizer
+          repository: flaneurette/PHP-Traffic-Volumizer
           token: ${{ secrets.SSP }}
           path: PHP-Traffic-Volumizer
       
@@ -166,7 +166,7 @@ jobs:
       - name: Checkout Tailscale-Split-Traffic-Setup-for-Web-Server
         uses: actions/checkout@v4
         with:
-          repository: activelore/Tailscale-Split-Traffic-Setup-for-Web-Server
+          repository: flaneurette/Tailscale-Split-Traffic-Setup-for-Web-Server
           token: ${{ secrets.SSP }}
           path: Tailscale-Split-Traffic-Setup-for-Web-Server
       
@@ -179,7 +179,7 @@ jobs:
       - name: Checkout VPS-Audit
         uses: actions/checkout@v4
         with:
-          repository: activelore/VPS-Audit
+          repository: flaneurette/VPS-Audit
           token: ${{ secrets.SSP }}
           path: VPS-Audit
       
@@ -192,7 +192,7 @@ jobs:
       - name: Checkout Hardening-Encryption-on-Linux
         uses: actions/checkout@v4
         with:
-          repository: activelore/Hardening-Encryption-on-Linux
+          repository: flaneurette/Hardening-Encryption-on-Linux
           token: ${{ secrets.SSP }}
           path: Hardening-Encryption-on-Linux
       
@@ -205,7 +205,7 @@ jobs:
       - name: Checkout Anti-RUDY
         uses: actions/checkout@v4
         with:
-          repository: activelore/Anti-RUDY
+          repository: flaneurette/Anti-RUDY
           token: ${{ secrets.SSP }}
           path: Anti-RUDY
       
@@ -218,7 +218,7 @@ jobs:
       - name: Checkout Persistent-Firewall
         uses: actions/checkout@v4
         with:
-          repository: activelore/Persistent-Firewall
+          repository: flaneurette/Persistent-Firewall
           token: ${{ secrets.SSP }}
           path: Persistent-Firewall
       
